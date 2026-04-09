@@ -41,8 +41,8 @@ We may update this policy and will post the new version with a new effective dat
 
 ## 8. Contact Us
 For questions or requests:  
-Email: support@ecopowerhub.ai  
+Email: developer@ecopowerhub.ai
 EcoPowerHub LLC  
-Laurel, Maryland, USA
+Columbia, Maryland, USA
 
 By using the App, you agree to this Privacy Policy.
