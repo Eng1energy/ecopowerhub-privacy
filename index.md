@@ -42,6 +42,7 @@ We may update this policy and will post the new version with a new effective dat
 ## 8. Contact Us
 For questions or requests:  
 Email: developer@ecopowerhub.ai
+
 EcoPowerHub LLC  
 Columbia, Maryland, USA
 
